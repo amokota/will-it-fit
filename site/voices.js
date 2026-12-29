@@ -1,0 +1,4 @@
+// Measured with build/fit.py on 36 texts each. pace: more is slower. gap: silence that comes with every sentence, in seconds.
+export const VOICES = [
+  { id: "lessac", name: "Piper Lessac, English (US)", lang: "en", pace: 1, gap: .34 }, { id: "amy", name: "Piper Amy, English (US)", lang: "en", pace: 1.1, gap: .73 }, { id: "ryan", name: "Piper Ryan, English (US)", lang: "en", pace: .99, gap: 0 }, { id: "alba", name: "Piper Alba, English (UK)", lang: "en", pace: 1.04, gap: .57 }, { id: "person-en", name: "A person reading aloud, English", lang: "en", pace: 1.28, gap: .6, rough: true },
+  { id: "cem", name: "Piper Cem, Turkish", lang: "tr", pace: 1, gap: .49 }, { id: "xlow", name: "Piper-TR xlow, Turkish", lang: "tr", pace: 1, gap: .45 }, { id: "dfki", name: "Piper DFKI, Turkish", lang: "tr", pace: .99, gap: .55 }, { id: "person-tr", name: "A person reading aloud, Turkish", lang: "tr", pace: 1.5, gap: .6, rough: true } ];

@@ -1,0 +1,7 @@
+error: typical, nine of ten, worst
+en-en_GB-alba-medium   7 scripts of about 14 s   sounds   4.1%   7.0%   7.0%   letters   3.8%  16.3%  16.3%   words  10.3%  16.9%  16.9%   (pace 0.98, gap 0.68)
+en-en_US-amy-medium    7 scripts of about 16 s   sounds   3.8%  11.4%  11.4%   letters   8.2%  15.6%  15.6%   words   6.0%  12.1%  12.1%   (pace 1.19, gap 0.75)
+en-en_US-ryan-medium   7 scripts of about 11 s   sounds   3.1%   9.0%   9.0%   letters  12.9%  18.9%  18.9%   words  21.0%  25.6%  25.6%   (pace 0.93, gap 0.09)
+tr-tr2                 6 scripts of about 13 s   sounds   5.3%  11.4%  11.4%   letters   4.2%  14.3%  14.3%   words   8.9%  19.0%  19.0%   (pace 1.05, gap 0.41)
+tr-tr_TR-dfki-medium   6 scripts of about 14 s   sounds   2.5%   4.1%   4.1%   letters   8.0%  10.4%  10.4%   words  10.8%  12.4%  12.4%   (pace 0.94, gap 0.70)
+all 33                                           sounds   3.8%   9.0%  11.4%   letters   7.7%  15.6%  18.9%   words   9.9%  21.0%  25.6%

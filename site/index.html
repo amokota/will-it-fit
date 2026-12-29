@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Will It Fit? How long your narration will be, before you make it</title>
+<meta name="description" content="Paste a script or subtitles and see how long a voice will need, before you pay for the recording.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="name">Will It Fit?</p>
+  <h1>Know the length before you make the voice</h1>
+  <p class="lead">Paste a script or a subtitle file. See how many seconds the voice will need, and which lines will not fit, without generating any sound.</p>
+</header>
+<main>
+  <section>
+    <label for="text">Script, or subtitles in SRT or VTT</label>
+    <textarea id="text" rows="13"></textarea>
+    <div class="row"><button class="btn" id="ex-script">Example script</button><button class="btn" id="ex-subs">Example subtitles</button><label class="btn">Open a file<input type="file" id="file" accept=".srt,.vtt,.txt,text/plain"></label></div>
+    <div class="fields">
+      <div><label for="voice">Voice</label><select id="voice"></select></div>
+      <div id="time-box"><label for="time">Time you have, in seconds</label><input id="time" type="number" min="1" step="1" value="30" inputmode="decimal"></div>
+    </div>
+    <details id="own"><summary>Set up your own voice</summary>
+      <p>Let your voice read both texts, and type how long each recording is. The first shows how fast it speaks, the second how long it rests between sentences.</p>
+      <label for="t1" id="q1"></label><p class="read" id="r1"></p><div class="sec"><input id="t1" type="number" min="0" step="0.1" inputmode="decimal"> seconds</div>
+      <label for="t2" id="q2"></label><p class="read" id="r2"></p><div class="sec"><input id="t2" type="number" min="0" step="0.1" inputmode="decimal"> seconds</div>
+      <button class="btn" id="save">Use this voice</button> <span id="own-note" role="status"></span>
+    </details>
+  </section>
+  <section id="result" aria-live="polite"></section>
+</main>
+<section class="notes">
+  <h2>Good to know</h2>
+  <ul>
+    <li>Your text stays in this browser. Nothing is sent anywhere.</li>
+    <li>In the test, nine of ten scripts were within 9 percent once the voice was set up.</li>
+    <li>People differ far more than computer voices. For a human reader, time your own reading and set it up as your voice.</li>
+  </ul>
+</section>
+<script type="module" src="app.js"></script>
+</body>
+</html>
