@@ -30,7 +30,7 @@ Open http://localhost:8000. Text stays in the browser. From the command line (No
 
 ## How accurate
 
-13 scripts written for the test (advertisement, announcement, recipe, audio guide and so on), read by three English and two Turkish voices: 33 recordings of 8 to 19 seconds. Each voice was set up only with its two reading texts.
+13 scripts written for the test (advertisement, announcement, recipe, audio guide and so on), read by three English and two Turkish voices: 33 recordings of 8 to 17 seconds. Each voice was set up only with its two reading texts.
 
 | error | typical | nine of ten below | worst |
 |---|---|---|---|
